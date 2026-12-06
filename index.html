@@ -1,150 +1,474 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Selva Karuppasamy M | Gen AI Engineer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="description" content="Selva Karuppasamy M - Backend & Gen AI Engineer Portfolio">
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-    <div class="container">
-        <h1>SELVA KARUPPASAMY M</h1>
-        <p class="subtitle">Gen AI Engineer</p>
-        <div class="contact-links">
-            <a href="mailto:selvakaruppasamym@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-            <a href="https://www.linkedin.com/in/selva-karuppasamym" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/SelvaKaruppasamyM" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-            <span><i class="fas fa-phone"></i> +91 6379638115</span>
-            <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
-        </div>
-        <div class="resume-cta">
-            <a href="SELVA_KARUPPASAMY_M_Resume.pdf" class="download-btn" download>
-                <i class="fas fa-file-download"></i> Download Resume
-            </a>
+    <!-- Interactive Cursor Glow Background -->
+    <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Splash Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <svg class="preloader-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-label="Selva logo">
+                <circle cx="32" cy="32" r="10"></circle>
+                <line x1="32" y1="2" x2="32" y2="14"></line>
+                <line x1="32" y1="50" x2="32" y2="62"></line>
+                <line x1="2" y1="32" x2="14" y2="32"></line>
+                <line x1="50" y1="32" x2="62" y2="32"></line>
+                <line x1="15" y1="15" x2="23" y2="23"></line>
+                <line x1="41" y1="41" x2="49" y2="49"></line>
+                <line x1="15" y1="49" x2="23" y2="41"></line>
+                <line x1="41" y1="23" x2="49" y2="15"></line>
+            </svg>
+            <span class="preloader-title">Selva</span>
         </div>
     </div>
-    </header>
 
-    <main class="container">
-        <section id="summary">
-            <h2>Professional Summary</h2>
-            <p>Backend & Gen AI Engineer with over 4 years of experience specializing in Python Tooling, Retrieval-Augmented Generation (RAG), and high-performance System Architecture. Proven track record of building scalable Multi-agent Systems and bridging product vision with technical execution. Skilled in modern AI methodologies (TDD/SDD), Prompt Engineering, and driving business value through optimized, backend infrastructure.</p>
-        </section>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-brand">
+                <span class="brand-dot"></span>
+                <span>Selva</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="SELVA_KARUPPASAMY_M_Resume.pdf" class="btn btn-primary btn-sm" download>
+                <i class="fas fa-file-download"></i>
+                <span>Download Resume</span>
+            </a>
+        </div>
+    </nav>
 
-        <section id="workflow">
-            <h2>The "Product-Minded" Workflow</h2>
-            <div class="workflow-container">
-                <div class="workflow-step">
-                    <i class="fas fa-users"></i>
-                    <h4>Collaborate</h4>
-                    <p>Partnering with Product Owners to define technical requirements.</p>
-                </div>
-                <div class="workflow-step">
-                    <i class="fab fa-figma"></i>
-                    <h4>Prototype</h4>
-                    <p>Presenting interactive Figma demos to align stakeholders before a single line of code is written.</p>
-                </div>
-                <div class="workflow-step">
-                    <i class="fas fa-code"></i>
-                    <h4>Develop</h4>
-                    <p>Implementing scalable backend logic using FastAPI, Phoenix, or Python modules.</p>
-                </div>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-content reveal">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Selva Karuppasamy M</h1>
+            <h2 class="hero-role">Backend &amp; <span class="gradient-text">Gen AI Engineer</span></h2>
+            <p class="hero-tagline">
+                Architecting scalable Multi-agent Systems, RAG pipelines, and high-performance Python backends with 4+ years of industry experience.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Let's Connect</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
-        </section>
+            <div class="hero-socials">
+                <a href="mailto:selvakaruppasamym@gmail.com" aria-label="Email" title="selvakaruppasamym@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/selva-karuppasamym" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/SelvaKaruppasamyM" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </section>
 
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <div class="skills-section">
-                <div class="skill-group">
-                    <h3>Languages & Frameworks</h3>
-                    <div class="tags">
-                        <span>Python (FastAPI, Flask, SQLAlchemy)</span>
-                        <span>SQLite</span>
-                        <span>PostgreSQL</span>
-                        <span>CFFI</span>
+    <!-- About & Tech Stack Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text card reveal">
+                    <h3>Professional Summary</h3>
+                    <p>
+                        Backend &amp; Gen AI Engineer with over 4 years of experience specializing in Python Tooling, Retrieval-Augmented Generation (RAG), and high-performance System Architecture. Proven track record of building scalable Multi-agent Systems and bridging product vision with technical execution.
+                    </p>
+                    <p>
+                        Skilled in modern AI methodologies (TDD/SDD), Prompt Engineering, and driving business value through optimized backend infrastructure.
+                    </p>
+                    <div class="about-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
+                        <span><i class="fas fa-phone"></i> +91 6379638115</span>
                     </div>
                 </div>
-                <div class="skill-group">
-                    <h3>Gen AI & LLM Ecosystems</h3>
-                    <div class="tags">
-                        <span>Langchain & LangGraph</span>
-                        <span>Agentic AI & RAG</span>
-                        <span>Multi-agent Systems</span>
-                        <span>MCP (Model Context Protocol)</span>
-                        <span>OpenCode & Antigravity</span>
-                        <span>Prompt Engineering</span>
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <h3>System & Design / Cloud</h3>
-                    <div class="tags">
-                        <span>System Design</span>
-                        <span>Microservices</span>
-                        <span>Figma</span>
-                        <span>REST API</span>
-                        <span>Git & SVN</span>
-                        <span>CI/CD Pipelines</span>
-                        <span>WSL & Docker</span>
+
+                <div class="workflow-card card reveal">
+                    <h3>The "Product-Minded" Workflow</h3>
+                    <div class="workflow-steps">
+                        <div class="workflow-item">
+                            <div class="workflow-icon"><i class="fas fa-users"></i></div>
+                            <div>
+                                <h4>Collaborate</h4>
+                                <p>Partnering with Product Owners to define technical requirements.</p>
+                            </div>
+                        </div>
+                        <div class="workflow-item">
+                            <div class="workflow-icon"><i class="fab fa-figma"></i></div>
+                            <div>
+                                <h4>Prototype</h4>
+                                <p>Presenting interactive Figma demos to align stakeholders before writing code.</p>
+                            </div>
+                        </div>
+                        <div class="workflow-item">
+                            <div class="workflow-icon"><i class="fas fa-code"></i></div>
+                            <div>
+                                <h4>Develop</h4>
+                                <p>Implementing scalable backend logic using FastAPI, Phoenix, or Python modules.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <section id="experience">
-            <h2>Professional Experience</h2>
-            <div class="job">
-                <div class="job-header">
-                    <h3>Associate Software Developer</h3>
-                    <span class="company">Zentron Labs Pvt Ltd | July 2022 - Present</span>
+            <!-- Tech Stack -->
+            <div class="tech-stack reveal">
+                <h3 class="subsection-title">Technical Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-category card">
+                        <h4><i class="fas fa-terminal"></i> Languages &amp; Frameworks</h4>
+                        <div class="skill-pills">
+                            <span>Python (FastAPI, Flask, SQLAlchemy)</span>
+                            <span>SQLite</span>
+                            <span>PostgreSQL</span>
+                            <span>CFFI</span>
+                            <span>Elixir &amp; Phoenix LiveView</span>
+                        </div>
+                    </div>
+                    <div class="skill-category card">
+                        <h4><i class="fas fa-brain"></i> Gen AI &amp; LLM Ecosystems</h4>
+                        <div class="skill-pills">
+                            <span>LangChain &amp; LangGraph</span>
+                            <span>Agentic AI &amp; RAG</span>
+                            <span>Multi-agent Systems</span>
+                            <span>MCP (Model Context Protocol)</span>
+                            <span>OpenCode &amp; Antigravity</span>
+                            <span>Prompt Engineering</span>
+                        </div>
+                    </div>
+                    <div class="skill-category card">
+                        <h4><i class="fas fa-server"></i> System &amp; Design / Cloud</h4>
+                        <div class="skill-pills">
+                            <span>System Design</span>
+                            <span>Microservices</span>
+                            <span>Figma</span>
+                            <span>REST API</span>
+                            <span>Git &amp; SVN</span>
+                            <span>CI/CD Pipelines</span>
+                            <span>WSL &amp; Docker</span>
+                        </div>
+                    </div>
                 </div>
-                <ul>
-                    <li>Architected a Python FastAPI backend for a CVaaS platform, supporting 50 concurrent tasks and processing 100+ MB of image data.</li>
-                    <li>Modernized legacy compute functions with CFFI-based Python modules, halving image-processing latency and raising throughput to 15 fps.</li>
-                    <li>Mentored 3 junior developers in backend system design, SDD/TDD methodologies, and code reviews, accelerating onboarding and team delivery.</li>
-                    <li>Collaborated with Product Owners to define requirements and deliver interactive Figma prototypes, cutting initial feature deployment time by ~1 week.</li>
-                </ul>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <div class="project-grid">
-                <div class="project-card">
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Career</span>
+                <h2 class="section-title">My Work Timeline</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Associate Software Developer</h3>
+                                <p class="timeline-company">Zentron Labs Pvt Ltd</p>
+                            </div>
+                            <span class="timeline-date">July 2022 – Present</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Architected a Python FastAPI backend for a CVaaS platform, supporting 50 concurrent tasks and processing 100+ MB of image data.</li>
+                            <li>Modernized legacy compute functions with CFFI-based Python modules, halving image-processing latency and raising throughput to 15 fps.</li>
+                            <li>Mentored 3 junior developers in backend system design, SDD/TDD methodologies, and code reviews, accelerating onboarding and team delivery.</li>
+                            <li>Collaborated with Product Owners to define requirements and deliver interactive Figma prototypes, cutting initial feature deployment time by ~1 week.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Bachelor of Electrical and Electronics Engineering</h3>
+                                <p class="timeline-company">Alagappa Chettiar Government College of Engineering and Technology</p>
+                            </div>
+                            <span class="timeline-date">July 2018 – April 2022</span>
+                        </div>
+                        <p class="timeline-edu">CGPA: <strong>8.6 / 10</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card card reveal">
+                    <div class="project-top">
+                        <span class="project-icon"><i class="fas fa-robot"></i></span>
+                        <span class="project-tag">Multi-Agent AI</span>
+                    </div>
                     <h3>Agentic LabVIEW to Python Compiler</h3>
                     <p>Architected a Multi-agent System using LangGraph to automatically translate visual LabVIEW code into Python/C++. Built a decoupled architecture featuring a CustomTkinter GUI frontend and specialized backend agents for parsing XML logic, processing JSON data flows, and analyzing block diagram images using the Gemini API.</p>
-                </div>
-                <div class="project-card">
+                </article>
+
+                <article class="project-card card reveal">
+                    <div class="project-top">
+                        <span class="project-icon"><i class="fas fa-sliders-h"></i></span>
+                        <span class="project-tag">Real-Time Web</span>
+                    </div>
                     <h3>Real-Time Part Configurator</h3>
                     <p>Developed a responsive, real-time configurator platform from the ground up using Elixir and Phoenix LiveView. Applied SDD/TDD methodologies alongside AI backend tooling to build seamless, interactive user experiences with minimal latency. Integrated Playwright MCP to facilitate advanced AI-driven development and testing workflows.</p>
-                </div>
-                <div class="project-card">
+                </article>
+
+                <article class="project-card card reveal">
+                    <div class="project-top">
+                        <span class="project-icon"><i class="fas fa-eye"></i></span>
+                        <span class="project-tag">Backend &amp; CV</span>
+                    </div>
                     <h3>CVaaS Infrastructure Development</h3>
                     <p>Built a high-performance Python backend featuring asynchronous processing, PostgreSQL database integration, and real-time health monitoring for computer vision tasks.</p>
-                </div>
-                <div class="project-card">
+                </article>
+
+                <article class="project-card card reveal">
+                    <div class="project-top">
+                        <span class="project-icon"><i class="fas fa-cubes"></i></span>
+                        <span class="project-tag">System Architecture</span>
+                    </div>
                     <h3>Industrial Configurator Architecture</h3>
                     <p>Designed a modular framework for an industrial configurator integrating C++ DLLs, reducing new feature integration time from 1 week to 3 days while minimizing technical debt.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section section-alt">
+        <div class="container">
+            <div class="section-header cert-header reveal">
+                <div>
+                    <span class="section-label">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+                <div class="cert-controls">
+                    <button type="button" class="cert-nav-btn" id="certPrev" aria-label="Previous certifications">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button type="button" class="cert-nav-btn" id="certNext" aria-label="Next certifications">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
                 </div>
             </div>
-        </section>
 
-        <section id="education">
-            <h2>Education</h2>
-            <div class="education-card">
-                <div class="edu-header">
-                    <strong>Bachelor of Electrical and Electronics Engineering</strong>
-                    <span class="cgpa">CGPA: 8.6/10</span>
-                </div>
-                <p>Alagappa Chettiar Government College of Engineering and Technology | July 2018 - April 2022</p>
+            <div class="certifications-track" id="certTrack">
+                <article class="cert-card card reveal">
+                    <div class="cert-top">
+                        <span class="cert-issuer"><i class="fas fa-certificate"></i> IBM (Coursera)</span>
+                        <span class="cert-date">11/2026 – 12/2026</span>
+                    </div>
+                    <h3>Agentic AI with LangChain and LangGraph</h3>
+                    <p>Built stateful, multi-agent systems and Agentic RAG pipelines using LangChain and LangGraph, implementing ReAct, Reflection, and Reflexion architectures with persistent memory and conditional routing.</p>
+                    <a href="https://coursera.org/share/75dd7dfb1f1d85dd4c846da7dada728b" target="_blank" rel="noopener noreferrer" class="cert-link">
+                        <span>View Certificate</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </article>
+
+                <article class="cert-card card reveal">
+                    <div class="cert-top">
+                        <span class="cert-issuer"><i class="fas fa-certificate"></i> IBM (Coursera)</span>
+                        <span class="cert-date">11/2026 – 11/2026</span>
+                    </div>
+                    <h3>Build RAG Applications: Get Started</h3>
+                    <p>Completed hands-on training in designing and building Retrieval-Augmented Generation (RAG) pipelines, covering document chunking, embeddings, vector databases, and LLM integration for context-aware AI applications.</p>
+                    <a href="https://coursera.org/verify/UKB07OHP8M7D" target="_blank" rel="noopener noreferrer" class="cert-link">
+                        <span>View Certificate</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </article>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Selva Karuppasamy M | Portfolio</p>
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Get in Touch</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info card reveal">
+                    <h3>Let's build something great together</h3>
+                    <p>I'm always open to discussing Gen AI architectures, backend systems, or new opportunities. Feel free to reach out directly.</p>
+                    <div class="contact-links-list">
+                        <a href="mailto:selvakaruppasamym@gmail.com" class="contact-link-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>selvakaruppasamym@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/selva-karuppasamym" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/SelvaKaruppasamyM" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <div class="contact-link-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 6379638115</span>
+                        </div>
+                        <div class="contact-link-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bengaluru, Karnataka</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form card reveal">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <p id="formStatus" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Selva</h3>
+                <p>Crafting solutions that connect people and ideas.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:selvakaruppasamym@gmail.com">selvakaruppasamym@gmail.com</a></li>
+                    <li><a href="https://www.linkedin.com/in/selva-karuppasamym" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/SelvaKaruppasamyM" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Selva Karuppasamy M. All rights reserved.</p>
+        </div>
     </footer>
+
+    <script>
+        // Interactive cursor background glow
+        const cursorGlow = document.getElementById('cursor-glow');
+        window.addEventListener('mousemove', (e) => {
+            cursorGlow.style.setProperty('--mx', `${e.clientX}px`);
+            cursorGlow.style.setProperty('--my', `${e.clientY}px`);
+            cursorGlow.style.opacity = '1';
+        });
+
+        window.addEventListener('mouseleave', () => {
+            cursorGlow.style.opacity = '0';
+        });
+
+        // Preloader fade out
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 500);
+            }, 600);
+        });
+
+        // Scroll reveal animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // Certifications horizontal scroll controls
+        const certTrack = document.getElementById('certTrack');
+        const certPrev = document.getElementById('certPrev');
+        const certNext = document.getElementById('certNext');
+        if (certTrack && certPrev && certNext) {
+            const scrollAmount = () => certTrack.clientWidth * 0.5 + 12;
+            certPrev.addEventListener('click', () => certTrack.scrollBy({ left: -scrollAmount(), behavior: 'smooth' }));
+            certNext.addEventListener('click', () => certTrack.scrollBy({ left: scrollAmount(), behavior: 'smooth' }));
+        }
+
+        // Contact form mailto fallback
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const status = document.getElementById('formStatus');
+
+            const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
+            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+            window.location.href = `mailto:selvakaruppasamym@gmail.com?subject=${subject}&body=${body}`;
+            status.textContent = 'Opening your email client...';
+            status.className = 'form-status success';
+        });
+    </script>
 </body>
 </html>
